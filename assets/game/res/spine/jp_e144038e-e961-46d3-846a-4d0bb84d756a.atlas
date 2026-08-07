@@ -1,0 +1,55 @@
+
+jp.png
+size: 163,209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_gd2
+  rotate: true
+  xy: 80, 45
+  size: 71, 72
+  orig: 74, 76
+  offset: 1, 2
+  index: -1
+tx_guangdian
+  rotate: false
+  xy: 2, 119
+  size: 96, 88
+  orig: 96, 88
+  offset: 0, 0
+  index: -1
+tx_ssq02
+  rotate: true
+  xy: 136, 2
+  size: 41, 25
+  orig: 112, 125
+  offset: 15, 6
+  index: -1
+tx_ssq03
+  rotate: true
+  xy: 100, 118
+  size: 40, 51
+  orig: 112, 125
+  offset: 4, 9
+  index: -1
+tx_ssq05
+  rotate: true
+  xy: 2, 14
+  size: 103, 76
+  orig: 112, 125
+  offset: 4, 25
+  index: -1
+tx_ssq07
+  rotate: true
+  xy: 100, 160
+  size: 47, 56
+  orig: 112, 125
+  offset: 60, 62
+  index: -1
+tx_ssq09
+  rotate: false
+  xy: 80, 7
+  size: 54, 36
+  orig: 112, 125
+  offset: 50, 81
+  index: -1

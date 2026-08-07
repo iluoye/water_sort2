@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e45d371c-44dd-4f6e-86d2-a26da1407b72",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 148,
+  "height": 36,
+  "platformSettings": {},
+  "subMetas": {
+    "游戏卡死": {
+      "ver": "1.0.6",
+      "uuid": "474b4ae4-581c-4875-9e48-52fa014e080d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e45d371c-44dd-4f6e-86d2-a26da1407b72",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 148,
+      "height": 36,
+      "rawWidth": 148,
+      "rawHeight": 36,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

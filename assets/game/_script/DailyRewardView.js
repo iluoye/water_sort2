@@ -1,0 +1,26 @@
+var def_DailyRewardView;
+var n;
+var a;
+var r;
+var s;
+var c;
+var l;
+s = require("BasePanel");
+n = (a = cc._decorator).ccclass;
+r = a.property;
+c = s.default;
+l = function () {
+  var t;
+  (t = null !== c && c.apply(this, arguments) || this).panel = null;
+  t.btnClose = null;
+  t.btnGet = null;
+  t.btnGray = null;
+  return t;
+};
+__extends(l, c);
+__decorate([r(cc.Node)], l.prototype, "panel", undefined);
+__decorate([r(cc.Node)], l.prototype, "btnClose", undefined);
+__decorate([r(cc.Node)], l.prototype, "btnGet", undefined);
+__decorate([r(cc.Node)], l.prototype, "btnGray", undefined);
+def_DailyRewardView = __decorate([n], l);
+exports.default = def_DailyRewardView;

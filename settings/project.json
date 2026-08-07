@@ -1,0 +1,23 @@
+{
+  "collision-matrix": [
+    [
+      false
+    ],
+    [
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ]
+  ],
+  "group-list": [
+    "top",
+    "center",
+    "bottom"
+  ],
+  "start-scene": "b6a38abf-5ee9-4ec3-95fd-be83f3c5ee80",
+  "last-module-event-record-time": 1777041722397
+}

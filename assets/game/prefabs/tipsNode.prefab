@@ -1,0 +1,136 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "tipsNode",
+    "data": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "tipsNode",
+    "_children": [
+      {
+        "__id__": 2
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 6
+      },
+      {
+        "__id__": 7
+      }
+    ],
+    "_prefab": {
+      "__id__": 8
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 190.03,
+      "height": 59
+    },
+    "_id": "0753eccf-f63f-47a8-bcdd-7fae6ce01c71"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "msgLab",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__id__": 4
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 150.03,
+      "height": 50.4
+    }
+  },
+  {
+    "__type__": "cc.Label",
+    "_string": "第1层 - 4关",
+    "_fontSize": 30,
+    "_N$horizontalAlign": 1,
+    "_N$verticalAlign": 1,
+    "node": {
+      "__id__": 2
+    },
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_N$string": "第1层 - 4关"
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "14wvrIzllM94NsSy4X9VNP",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_type": 1,
+    "_sizeMode": 0,
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_spriteFrame": {
+      "__uuid__": "e1ea6321-c671-4bd3-b031-04991416a633"
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "b1711wB2tRIW4rtXKNmGbDR",
+    "layout": {
+      "__id__": 7
+    },
+    "msgLab": {
+      "__id__": 3
+    },
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Layout",
+    "_resize": 1,
+    "_N$layoutType": 1,
+    "_N$paddingLeft": 20,
+    "_N$paddingRight": 20,
+    "node": {
+      "__id__": 1
+    },
+    "_layoutSize": {
+      "__type__": "cc.Size",
+      "width": 190.03,
+      "height": 59
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "asset": {
+      "__id__": 0
+    },
+    "root": {
+      "__id__": 1
+    }
+  }
+]

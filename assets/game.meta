@@ -1,0 +1,15 @@
+{
+  "ver": "1.1.3",
+  "uuid": "351f47f9-43d0-4d5c-866f-ace2ad45a6e1",
+  "importer": "folder",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": 6,
+  "compressionType": {
+    "wechatgame": "subpackage"
+  },
+  "optimizeHotUpdate": {},
+  "inlineSpriteFrames": {},
+  "isRemoteBundle": {},
+  "subMetas": {}
+}

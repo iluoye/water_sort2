@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a6e9dcb9-f9a5-42a9-a80d-6b47e8307423",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 186,
+  "height": 123,
+  "platformSettings": {},
+  "subMetas": {
+    "道具按钮": {
+      "ver": "1.0.6",
+      "uuid": "2c789e0b-1147-4a0b-9e33-bded04fd4657",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a6e9dcb9-f9a5-42a9-a80d-6b47e8307423",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 4,
+      "trimY": 4,
+      "width": 177,
+      "height": 115,
+      "rawWidth": 186,
+      "rawHeight": 123,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,125 @@
+
+sunjian_skill4.png
+size: 330,521
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_skill1_guangquan_0001
+  rotate: false
+  xy: 118, 63
+  size: 108, 108
+  orig: 115, 115
+  offset: 3, 4
+  index: -1
+TX_skill1_qiu_0001
+  rotate: false
+  xy: 250, 336
+  size: 78, 78
+  orig: 102, 102
+  offset: 12, 12
+  index: -1
+tx_gchd3
+  rotate: false
+  xy: 2, 393
+  size: 130, 126
+  orig: 134, 133
+  offset: 2, 1
+  index: -1
+tx_gd2
+  rotate: true
+  xy: 250, 263
+  size: 71, 72
+  orig: 74, 76
+  offset: 1, 2
+  index: -1
+tx_guangdian
+  rotate: false
+  xy: 2, 71
+  size: 96, 88
+  orig: 96, 88
+  offset: 0, 0
+  index: -1
+tx_quanxiao01
+  rotate: false
+  xy: 134, 405
+  size: 114, 114
+  orig: 130, 130
+  offset: 8, 8
+  index: -1
+tx_quanxiao02
+  rotate: false
+  xy: 134, 289
+  size: 114, 114
+  orig: 130, 130
+  offset: 8, 8
+  index: -1
+tx_quanxiao03
+  rotate: false
+  xy: 2, 277
+  size: 114, 114
+  orig: 130, 130
+  offset: 8, 8
+  index: -1
+tx_quanxiao04
+  rotate: false
+  xy: 118, 173
+  size: 114, 114
+  orig: 130, 130
+  offset: 8, 8
+  index: -1
+tx_quanxiao05
+  rotate: false
+  xy: 2, 161
+  size: 114, 114
+  orig: 130, 130
+  offset: 8, 8
+  index: -1
+tx_quanxiao06
+  rotate: true
+  xy: 228, 44
+  size: 111, 100
+  orig: 130, 130
+  offset: 9, 22
+  index: -1
+tx_quanxiao07
+  rotate: true
+  xy: 234, 157
+  size: 104, 93
+  orig: 130, 130
+  offset: 14, 28
+  index: -1
+tx_ssq02
+  rotate: false
+  xy: 51, 2
+  size: 41, 25
+  orig: 112, 125
+  offset: 15, 6
+  index: -1
+tx_ssq03
+  rotate: true
+  xy: 51, 29
+  size: 40, 51
+  orig: 112, 125
+  offset: 4, 9
+  index: -1
+tx_ssq05
+  rotate: true
+  xy: 250, 416
+  size: 103, 76
+  orig: 112, 125
+  offset: 4, 25
+  index: -1
+tx_ssq07
+  rotate: false
+  xy: 2, 13
+  size: 47, 56
+  orig: 112, 125
+  offset: 60, 62
+  index: -1
+tx_ssq09
+  rotate: true
+  xy: 104, 7
+  size: 54, 36
+  orig: 112, 125
+  offset: 50, 81
+  index: -1

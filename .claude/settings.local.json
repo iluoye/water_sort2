@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "WebFetch(domain:developers.tiktok.com)",
+      "Bash(grep -rn Label E:/code/game/unwater/assets/game/prefabs --include=*.json)"
+    ]
+  }
+}

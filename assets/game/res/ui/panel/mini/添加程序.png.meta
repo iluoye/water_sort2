@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d7a56c3b-e6df-4c9e-9ee9-38f783a2ea0d",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": false,
+  "width": 235,
+  "height": 63,
+  "platformSettings": {},
+  "subMetas": {
+    "添加程序": {
+      "ver": "1.0.6",
+      "uuid": "ab7ec35a-c34c-4c3e-9ab2-eba9d1f59f0a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d7a56c3b-e6df-4c9e-9ee9-38f783a2ea0d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 235,
+      "height": 63,
+      "rawWidth": 235,
+      "rawHeight": 63,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

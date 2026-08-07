@@ -1,0 +1,252 @@
+[
+  {
+    "__type__": "cc.SceneAsset",
+    "_name": "Main_LandScape",
+    "scene": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Scene",
+    "_name": "New Node",
+    "_active": false,
+    "_children": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 12
+      }
+    ],
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0,
+      "y": 0
+    },
+    "_trs": {
+      "ctor": "Float64Array",
+      "__type__": "TypedArray",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_id": "b6a38abf-5ee9-4ec3-95fd-be83f3c5ee80"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Main_Camera",
+    "_id": "695zAWYStDfZFGgfcdARY8",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 3
+      },
+      {
+        "__id__": 4
+      }
+    ],
+    "_trs": {
+      "ctor": "Float64Array",
+      "__type__": "TypedArray",
+      "array": [
+        375,
+        667,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Camera",
+    "_clearFlags": 7,
+    "_depth": -1,
+    "node": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 18,
+    "node": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Canvas",
+    "_id": "ddHvXYSV5InaHi9JkNJ7nw",
+    "_children": [
+      {
+        "__id__": 6
+      },
+      {
+        "__id__": 7
+      },
+      {
+        "__id__": 8
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 9
+      },
+      {
+        "__id__": 10
+      },
+      {
+        "__id__": 11
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 750,
+      "height": 1334
+    },
+    "_trs": {
+      "ctor": "Float64Array",
+      "__type__": "TypedArray",
+      "array": [
+        375,
+        667,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_parent": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Scene",
+    "_parent": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "AD",
+    "_parent": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "TOP",
+    "_parent": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Canvas",
+    "_fitWidth": true,
+    "_fitHeight": false,
+    "_designResolution": {
+      "__type__": "cc.Size",
+      "width": 750,
+      "height": 1334
+    },
+    "node": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 45,
+    "node": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "032c7fIswZAUrSMTW/NkOvF",
+    "Huawei_Login_Prefab": {
+      "__uuid__": "9f4d0d54-d411-4c51-90bf-639a7c935746"
+    },
+    "Huawei_Logout_Prefab": {
+      "__uuid__": "2315b8d5-d670-4cae-a0c9-dfeb21a9dc8e"
+    },
+    "Huawei_Native_Prefab": {
+      "__uuid__": "6dafc2b7-c691-4408-bb25-af5d4cc49b1c"
+    },
+    "Prefab_Scene_PrivacyPolicy_Health": {
+      "__uuid__": "1dffe61b-bb64-4fe8-8706-a8a2b0f4f714"
+    },
+    "Prefab_Scene_Loading": {
+      "__uuid__": "96552ca8-e7ce-4dcd-8446-6dfc025cbd55"
+    },
+    "Prefab_PrivacyPolicy": {
+      "__uuid__": "da797284-440d-4b07-8713-759674d95394"
+    },
+    "Prefab_Box": {
+      "__uuid__": "8c42026b-960b-4559-890e-6993d94d5771"
+    },
+    "Ad_Buttons": {
+      "__uuid__": "e07db9dc-3532-4660-9931-eca7ce0f75ba"
+    },
+    "node": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "ADTopNode",
+    "_id": "dcHU/Pp2dEPJKjx3T7nMEA",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 13
+      }
+    ],
+    "_trs": {
+      "ctor": "Float64Array",
+      "__type__": "TypedArray",
+      "array": [
+        375,
+        667,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 18,
+    "node": {
+      "__id__": 12
+    }
+  }
+]
