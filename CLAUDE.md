@@ -87,3 +87,12 @@ App.track    - 数据埋点 (TrackEnums)
 - 添加新功能先从对应的 `_script` 模块开始
 - 配置文件 (`levelConf.json`) 可直接编辑修改关卡
 - 预制体 (`prefabs/`) 包含游戏对象的预设配置
+## 启动画面 (Splash Screen) 处理
+
+已修改 \settings/builder.json\ 添加了 \splashScreen\ 配置：
+- \displayWatermark: false\ — 关闭 Cocos 水印
+- \ase64\ 设置为全透明 PNG — 启动时不显示任何 logo
+- 当前构建产物 \uild/web-mobile/\ 也已同步修改（CSS 移除背景图、HTML 标题改为 \water\）
+
+> 如果重新构建，需要再在构建面板中手动去除启动图，或确保 \settings/builder.json\ 中的 \splashScreen\ 配置不被覆盖。
+
